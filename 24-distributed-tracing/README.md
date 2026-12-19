@@ -41,6 +41,7 @@ All in [tracing.py](tracing.py):
 
 ```bash
 python demo.py
+python demo.py --seed 7    # a different random run
 python -m unittest
 ```
 

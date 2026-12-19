@@ -33,6 +33,7 @@ All in [cdn.py](cdn.py):
 
 ```bash
 python demo.py
+python demo.py --seed 7    # a different random run
 python -m unittest
 ```
 

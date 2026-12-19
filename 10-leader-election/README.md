@@ -36,6 +36,7 @@ All in [leader_election.py](leader_election.py). The network is an in-memory loo
 
 ```bash
 python demo.py
+python demo.py --seed 7    # a different random run
 python -m unittest
 ```
 
