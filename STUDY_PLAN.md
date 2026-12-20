@@ -1,6 +1,6 @@
 # The 4-week study plan
 
-Chapters 01 to 24 in 4 weeks: one chapter a day for six days, then a full mock interview on day 7. Each week ends with a 45-minute mock interview, and every mock is placed after the chapters it draws on.
+Study 24 core chapters in 4 weeks, followed by four additional chapters and the remaining mock interviews. Each week has six chapter days and one interview practice day. Before your first mock interview, review [Capacity Estimation](26-capacity-estimation/) and keep [NUMBERS.md](NUMBERS.md) available.
 
 **Track your progress.** Fork the repo, then tick the boxes in your fork as you go: open this file on GitHub, click the pencil, change `[ ]` to `[x]` and commit. Your fork becomes a record of what you've studied.
 
@@ -14,6 +14,8 @@ Chapters 01 to 24 in 4 weeks: one chapter a day for six days, then a full mock i
 6. **Answer out loud.** Answer the chapter's 8 interview questions before reading the hints, then run `python quiz.py NN` from the repo root (for example `python quiz.py 03`).
 
 Then review your [flashcards](#flashcards) for the day: about 10 minutes.
+
+After each mock interview, complete the [self-review checklist](interviews/README.md#review-your-answer) and revisit the chapters where you struggled.
 
 ## Week 1: Handling traffic
 
@@ -63,7 +65,7 @@ Then review your [flashcards](#flashcards) for the day: about 10 minutes.
 - [ ] [27 Database Indexes](27-database-indexes/): what an index costs to read and to keep, why random IDs hurt a B-tree, and how an LSM tree avoids it. It uses chapter 02's cache and chapter 08's Bloom filter.
 - [ ] [28 Transactions and Isolation](28-transactions-and-isolation/): why a transaction alone doesn't stop a double booking, and what each isolation level misses. Then reread the [payment system mock interview](interviews/05-payment-system.md), which uses it. New chapters are added to this list as they're published.
 - [ ] The [news feed mock interview](interviews/11-news-feed.md), now that chapter 26 is done, then [Design 04: news feed](designs/04-news-feed/): "design Twitter's timeline" run three ways, push, pull and the hybrid, on the same traffic. Change one constant and watch the cost move between writes and reads.
-- [ ] The full quiz, a few times: `python quiz.py` asks 10 random questions across all chapters.
+- [ ] Run the full quiz with `python quiz.py all`, or practice 10 random questions at a time with `python quiz.py`.
 - [ ] The second challenge in every chapter where you only did one.
 - [ ] The night before your interview: [CHEATSHEET.md](CHEATSHEET.md), then [NUMBERS.md](NUMBERS.md).
 
