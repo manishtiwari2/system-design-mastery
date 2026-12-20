@@ -172,6 +172,9 @@ Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](ht
 
 [Manish Tiwari](https://github.com/manishtiwari2) owns and maintains this edition of System Design Mastery. It builds on the [original MIT-licensed project](https://github.com/mannietech15/system-design-mastery) by Mannie (Manasseh) and its contributors.
 
+<details>
+<summary>Original project contributors</summary>
+
 <p align="left">
   <a href="https://github.com/mannietech15"><img src="assets/contributors/mannietech15.svg" width="136" alt="Manasseh"></a>
   <a href="https://github.com/Codre01"><img src="assets/contributors/Codre01.svg" width="136" alt="Olaoye Paul Kolade"></a>
@@ -219,6 +222,8 @@ Questions, ideas or something you built on a chapter? Contact [Manish Tiwari](ht
   <a href="https://github.com/lschiaffino"><img src="assets/contributors/lschiaffino.svg" width="136" alt="Lautaro Schiaffino"></a>
   <a href="https://github.com/Terru03"><img src="assets/contributors/Terru03.svg" width="136" alt="Terru03"></a>
 </p>
+
+</details>
 
 If this repo helped a concept click, a star helps the next learner find it.
 
